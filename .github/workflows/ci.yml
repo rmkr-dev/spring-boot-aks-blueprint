@@ -12,7 +12,7 @@ concurrency:
 permissions:
   contents: read
 
-# Verified pin: annotated tag v0.4.2 on rmkr-dev/gha-reusable-workflows
+# Verified pin: annotated tag v0.5.2 on rmkr-dev/gha-reusable-workflows
 # (compatible java-maven-ci inputs; bump deliberately — do not float on @main).
 jobs:
   test:

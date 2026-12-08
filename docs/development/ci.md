@@ -6,20 +6,20 @@
 
 | Job | What it does |
 | --- | --- |
-| `test` | Calls reusable `java-maven-ci.yml@v0.4.2` — Temurin 21, `mvn -B test` |
+| `test` | Calls reusable `java-maven-ci.yml@v0.5.2` — Temurin 21, `mvn -B test` |
 | `docker` | Builds the multi-stage image locally on the runner (**no registry push**) |
 
 ## Reusable workflow pin
 
 ```yaml
-uses: rmkr-dev/gha-reusable-workflows/.github/workflows/java-maven-ci.yml@v0.4.2
+uses: rmkr-dev/gha-reusable-workflows/.github/workflows/java-maven-ci.yml@v0.5.2
 ```
 
-**Verified for this wave:** `v0.4.2` is an annotated tag on `rmkr-dev/gha-reusable-workflows` and is compatible with this consumer's inputs (`working-directory`, `java-version`, optional `timeout-minutes` / `fail-fast` / `enable-maven-cache` / `maven-goals`, plus additive `fetch-depth` / `java-distribution`). Pin an annotated tag; bump deliberately when the reusable contract changes; do not float this consumer on `@main`.
+**Verified for this wave:** `v0.5.2` is an annotated tag on `rmkr-dev/gha-reusable-workflows` and is compatible with this consumer's inputs (`working-directory`, `java-version`, optional `timeout-minutes` / `fail-fast` / `enable-maven-cache` / `maven-goals` / `maven-extra-args` / `maven-opts` / `fetch-depth` / `java-distribution`). Pin an annotated tag; bump deliberately when the reusable contract changes; do not float this consumer on `@main`.
 
 Caller contract: `pom.xml` at repository root (or under `working-directory`).
 
-Optional inputs available on `@v0.4.2` (defaults are fine here): `timeout-minutes`, `fail-fast`, `enable-maven-cache`, `maven-goals`, `fetch-depth`, `java-distribution`.
+Optional inputs available on `@v0.5.2` (defaults are fine here): `timeout-minutes`, `fail-fast`, `enable-maven-cache`, `maven-goals`, `maven-extra-args`, `maven-opts`, `fetch-depth`, `java-distribution`.
 
 ## Permissions
 

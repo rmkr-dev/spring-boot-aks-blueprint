@@ -77,7 +77,7 @@ A change is done when all of the following are true:
 - Actuator exposure includes `prometheus` only with `management.prometheus.metrics.export.enabled=true`.
 - Filters: `SecurityHeadersFilter` (`Cache-Control: no-store`), `RequestIdFilter` (sanitized ids + `logback-spring.xml` MDC).
 - K8s samples: uid/gid **10001**, `readOnlyRootFilesystem` + `emptyDir` `/tmp`, RollingUpdate `maxUnavailable: 0`, `minReadySeconds` / `progressDeadlineSeconds`, `preStop` + `terminationGracePeriodSeconds`; manifests remain reference-only.
-- CI pin: reusable `java-maven-ci.yml@v0.4.2` (annotated tag; bump deliberately).
+- CI pin: reusable `java-maven-ci.yml@v0.5.2` (annotated tag; bump deliberately).
 
 ## Final self-review
 
